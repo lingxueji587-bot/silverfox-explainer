@@ -1,4 +1,4 @@
-# silverfox-explainer（中文说明）
+﻿# silverfox-explainer（中文说明）
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -34,7 +34,7 @@ python tools/build.py
 python tools/build.py --check    # CI 同样的新鲜度检查
 
 # 测试
-node --test tests                # 12 个解码器测试（用真实字节样本）
+node --test tests/decoders.test.mjs                # 12 个解码器测试（用真实字节样本）
 python -m unittest discover -s tests   # 构建 / schema / 单文件检查
 ```
 

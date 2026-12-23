@@ -1,4 +1,4 @@
-name: ci
+﻿name: ci
 
 on:
   push:
@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: "22"
       - name: Node decoder tests
-        run: node --test tests
+        run: node --test tests/decoders.test.mjs
       - name: JS syntax check
         run: |
           node --check app/decoders.js

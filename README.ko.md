@@ -1,4 +1,4 @@
-# silverfox-explainer (한국어)
+﻿# silverfox-explainer (한국어)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -34,7 +34,7 @@ python tools/build.py
 python tools/build.py --check    # CI 와 동일한 최신성 검사
 
 # 테스트
-node --test tests                # 실제 샘플 바이트로 디코더 테스트 12개
+node --test tests/decoders.test.mjs                # 실제 샘플 바이트로 디코더 테스트 12개
 python -m unittest discover -s tests   # 빌드 / 스키마 / 단일 파일 검사
 ```
 

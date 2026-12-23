@@ -1,4 +1,4 @@
-# silverfox-explainer（日本語）
+﻿# silverfox-explainer（日本語）
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -34,7 +34,7 @@ python tools/build.py
 python tools/build.py --check    # CI と同じ鮮度チェック
 
 # テスト
-node --test tests                # 実サンプルを使ったデコーダテスト 12 件
+node --test tests/decoders.test.mjs                # 実サンプルを使ったデコーダテスト 12 件
 python -m unittest discover -s tests   # ビルド / スキーマ / 単一ファイルのチェック
 ```
 

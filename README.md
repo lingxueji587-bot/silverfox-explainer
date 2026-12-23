@@ -1,4 +1,4 @@
-# silverfox-explainer
+﻿# silverfox-explainer
 
 [![CI](https://github.com/lingxueji587-bot/silverfox-explainer/actions/workflows/ci.yml/badge.svg)](https://github.com/lingxueji587-bot/silverfox-explainer/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
@@ -43,7 +43,7 @@ python tools/build.py
 python tools/build.py --check    # CI-style freshness check
 
 # tests
-node --test tests                # 12 decoder tests on the real byte samples
+node --test tests/decoders.test.mjs                # 12 decoder tests on the real byte samples
 python -m unittest discover -s tests   # build / schema / single-file checks
 ```
 
